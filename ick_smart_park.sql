@@ -1,4 +1,4 @@
-DROP DATABASE IF EXISTS ick_smart_park;
+
 CREATE DATABASE ick_smart_park;
 USE ick_smart_park;
 

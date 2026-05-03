@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d1117;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    min-height: 100vh;
+}
+
+.register-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.register-box {
+    background: #161b22;
+    width: 100%;
+    max-width: 900px;
+    border-radius: 12px;
+    padding: 40px;
+    border: 1px solid #30363d;
+}
+
+.register-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 20px;
+}
+
+.register-header h2 {
+    color: #4d8ef0;
+    font-size: 24px;
+}
+
+.register-sub {
+    color: #8b949e;
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.badge-student {
+    background: rgba(77, 142, 240, 0.1);
+    color: #4d8ef0;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid #4d8ef0;
+}
+
+.register-panels {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.panel {
+    flex: 1;
+}
+
+.panel h3 {
+    font-size: 18px;
+    margin-bottom: 20px;
+    color: #f0f6fc;
+    border-left: 4px solid #4d8ef0;
+    padding-left: 12px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 13px;
+    color: #8b949e;
+}
+
+input[type="text"], 
+select {
+    width: 100%;
+    padding: 12px;
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    transition: border 0.2s;
+}
+
+input:focus, 
+select:focus {
+    border-color: #58a6ff;
+}
+
+.form-footer {
+    display: flex;
+    gap: 15px;
+    border-top: 1px solid #30363d;
+    padding-top: 25px;
+    align-items: center;
+}
+
+.btn-green {
+    background: #238636;
+    color: #fff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.btn-green:hover {
+    background: #2ea043;
+}
+
+.btn-back {
+    color: #8b949e;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 10px;
+}
+
+.btn-back:hover {
+    color: #fff;
+}
+
+.error-msg {
+    background: rgba(248, 81, 73, 0.1);
+    color: #f85149;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    border: 1px solid rgba(248, 81, 73, 0.4);
+}
+
+@media (max-width: 768px) {
+    .register-panels {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .register-box {
+        padding: 25px;
+    }
+
+    .form-footer {
+        flex-direction: column;
+    }
+
+    .btn-green {
+        width: 100%;
+    }
+}
