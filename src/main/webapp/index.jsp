@@ -3,7 +3,7 @@
 <html>
 <head>
     <title>ParkEZz</title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/main.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/main.css?v=1.1">
 </head>
 <body>
 
@@ -24,7 +24,6 @@
                 <label>Vehicle Number</label>
                 <input type="text" name="vehicleNo" placeholder="e.g. BA1PA1234" required/>
                 
-                <!-- Buttons moved inside the form for vertical alignment -->
                 <div class="button-container">
                     <div class="button-row">
                         <button type="submit" class="btn-blue">Sign In</button>
@@ -40,15 +39,11 @@
             </form>
         </div>
 
-        <div class="auth-right">
-            <div class="logo-box">
-                <div class="logo-icon">P</div>
-                <div class="logo-text">
-                    <span class="logo-ick">Park</span>
-                    <span class="logo-sub">EZz</span>
-                </div>
-            </div>
-        </div>
+       <div class="auth-right">
+   			 <div class="logo-container">
+        		<img src="${pageContext.request.contextPath}/logo/ford.jpeg" alt="ParkEZz Logo" class="main-logo">
+   			 </div>
+		</div>
     </div>
 </div>
 

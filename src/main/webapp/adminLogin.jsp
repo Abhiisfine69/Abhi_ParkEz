@@ -3,7 +3,7 @@
 <html>
 <head>
     <title>Admin Login - ParkEZz</title>
-    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/main.css">
+    <link rel="stylesheet" href="${pageContext.request.contextPath}/css/main.css?v=1.1">
 </head>
 <body>
 
@@ -31,12 +31,8 @@
         </div>
 
         <div class="auth-right">
-            <div class="logo-box">
-                <div class="logo-icon">P</div>
-                <div class="logo-text">
-                    <span class="logo-ick">Park</span>
-                    <span class="logo-sub">EZz</span>
-                </div>
+            <div class="logo-container">
+                <img src="${pageContext.request.contextPath}/logo/ford.jpeg" alt="ParkEZz Logo" class="main-logo">
             </div>
         </div>
     </div>

@@ -15,7 +15,6 @@ body {
 
 .auth-wrapper {
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
     min-height: 100vh;
@@ -26,23 +25,23 @@ body {
 .auth-box {
     display: flex;
     align-items: center;
-    justify-content: center;
-    gap: 80px;
+    justify-content: space-between; /* Spreads form and logo apart */
+    gap: 20px; 
     width: 100%;
-    max-width: 800px;
+    max-width: 1100px; /* Increased to allow for a bigger logo */
 }
 
 .auth-left {
-    flex: 1.2; /* Slightly wider to accommodate buttons */
+    flex: 1;
+    max-width: 450px;
     display: flex;
     flex-direction: column;
-    gap: 16px;
 }
 
 .auth-left h2 {
-    font-size: 28px;
+    font-size: 32px;
     color: #4d8ef0;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
 label {
@@ -52,66 +51,47 @@ label {
     color: #b0c4de;
 }
 
+/* LOGO SECTION UPDATES */
 .auth-right {
-    flex: 1;
+    flex: 1.5; /* Gives the right side more priority/space */
+    display: flex;
+    justify-content: flex-end; /* Aligns container to the far right */
+    align-items: center;
+}
+
+.logo-container {
+    width: 420px;  /* Increased size */
+    height: 420px; /* Increased size */
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-left: 60px; /* Pushes it further right from the form */
 }
 
-.logo-box {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-}
-
-.logo-icon {
-    width: 80px;
-    height: 80px;
-    background: #fff;
-    border-radius: 50%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 36px;
-    font-weight: bold;
-    color: #0d1117;
-}
-
-.logo-text {
-    display: flex;
-    flex-direction: column;
-}
-
-.logo-ick {
-    font-size: 32px;
-    font-weight: bold;
-    color: #b0c4de;
-}
-
-.logo-sub {
-    font-size: 24px;
-    font-weight: bold;
-    color: #b0c4de;
-}
-
-input[type="text"] {
+.main-logo {
     width: 100%;
-    padding: 12px 14px;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 0 20px rgba(77, 142, 240, 0.4));
+}
+
+/* INPUTS & BUTTONS */
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px;
     background: #fff;
     color: #000;
     border: none;
     border-radius: 6px;
-    font-size: 14px;
+    font-size: 16px;
     margin-bottom: 20px;
     outline: none;
 }
 
-/* Button Layout - Now aligned left under input */
 .button-container {
     display: flex;
     flex-direction: column;
-    align-items: flex-start; /* Aligns buttons to the left */
     gap: 12px;
     width: 100%;
 }
@@ -123,9 +103,9 @@ input[type="text"] {
 }
 
 .btn-blue, .btn-register, .btn-admin {
-    padding: 12px 20px;
+    padding: 14px 20px;
     border-radius: 6px;
-    font-size: 14px;
+    font-size: 15px;
     font-weight: 600;
     text-decoration: none;
     display: flex;
@@ -133,59 +113,51 @@ input[type="text"] {
     justify-content: center;
     border: none;
     cursor: pointer;
-    white-space: nowrap;
-    transition: opacity 0.2s;
+    transition: transform 0.2s, opacity 0.2s;
 }
 
 .btn-blue:hover, .btn-register:hover, .btn-admin:hover {
     opacity: 0.9;
+    transform: translateY(-1px);
 }
 
 .btn-blue {
     background: #2563eb;
     color: #fff;
-    flex: 1; /* Shared width */
+    flex: 1;
 }
 
 .btn-register {
     background: #2563eb;
     color: #fff;
-    flex: 2; /* Register button is slightly wider */
+    flex: 1.5;
 }
 
 .btn-admin {
     background: #374151;
     color: #d1d5db;
-    width: 100%; /* Full width under the first two buttons */
+    width: 100%;
 }
 
-.error-msg { color: #ff4d4d; font-size: 14px; }
-.success-msg { color: #44ff44; font-size: 14px; }
-
-@media (max-width: 600px) {
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
     .auth-box {
-        flex-direction: column-reverse; /* Logo on top for mobile */
-        gap: 40px;
+        flex-direction: column-reverse;
+        text-align: center;
     }
+    
+    .logo-container {
+        width: 250px;
+        height: 250px;
+        margin-left: 0;
+        margin-bottom: 20px;
+    }
+
+    .auth-left {
+        width: 100%;
+    }
+
     .button-row {
         flex-direction: column;
     }
-}
-
-input[type="password"] {
-    width: 100%;
-    padding: 12px 14px;
-    background: #fff;
-    color: #000;
-    border: none;
-    border-radius: 6px;
-    font-size: 14px;
-    margin-bottom: 20px;
-    outline: none;
-}
-
-
-.full-width {
-    width: 100% !important;
-    max-width: 100%;
 }
